@@ -19,7 +19,7 @@ from pathlib import Path
 SOURCE = "https://feinandorra.com/dades/ofertes.json"
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-UA = "andorra-job-market-data/1.0 (+https://github.com/BeNexe-Marcel/andorra-job-market-data)"
+UA = "andorra-job-market-data/1.0 (+https://github.com/BeNexeAndorra/andorra-job-market-data)"
 
 EMPLOYMENT = {"FULL_TIME": "full_time", "PART_TIME": "part_time", "SEASONAL": "seasonal",
               "TEMPORARY": "temporary", "CONTRACTOR": "contractor", "INTERN": "intern"}
