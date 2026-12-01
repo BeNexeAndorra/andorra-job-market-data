@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Andorra job market data"
+abstract: "Daily open statistics on job offers in Andorra (active offers, sectors, parishes, published salaries), built from feinandorra.com open data."
+type: dataset
+authors:
+  - name: "FeinAndorra (BeNexe S.L.)"
+    website: "https://feinandorra.com"
+    email: "hola@feinandorra.com"
+url: "https://feinandorra.com/dades/"
+repository-code: "https://github.com/BeNexe-Marcel/andorra-job-market-data"
+license: CC-BY-4.0
+keywords:
+  - Andorra
+  - labour market
+  - job offers
+  - salaries
+  - open data
