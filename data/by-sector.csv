@@ -1,13 +1,13 @@
 date,id,name,jobs,jobs_with_salary,median_salary_eur
-2026-12-01,comerc,Comerç,353,107,1670
-2026-12-01,hostaleria,Hostaleria i restauració,319,206,1610
-2026-12-01,construccio,Construcció i oficis,244,181,1930
-2026-12-01,oficina,Administració i oficina,108,29,2000
-2026-12-01,educacio,Educació i lleure,67,24,1820
-2026-12-01,transport,Transport i logística,57,15,1900
-2026-12-01,salut,Salut i atenció,47,15,1800
-2026-12-01,esqui-i-muntanya,Esquí i muntanya,33,0,
-2026-12-01,tecnologia,Tecnologia i màrqueting,32,14,1700
-2026-12-01,neteja,Neteja i manteniment,21,13,1600
-2026-12-01,benestar,Estètica i benestar,19,13,1630
-2026-12-01,banca,Banca i finances,6,2,
+2026-12-03,comerc,Comerç,343,106,1670
+2026-12-03,hostaleria,Hostaleria i restauració,315,204,1610
+2026-12-03,construccio,Construcció i oficis,226,174,1930
+2026-12-03,oficina,Administració i oficina,139,42,2000
+2026-12-03,transport,Transport i logística,62,19,1900
+2026-12-03,salut,Salut i atenció,62,21,1790
+2026-12-03,educacio,Educació i lleure,48,17,1930
+2026-12-03,neteja,Neteja i manteniment,39,23,1610
+2026-12-03,tecnologia,Tecnologia i màrqueting,27,6,1820
+2026-12-03,esqui-i-muntanya,Esquí i muntanya,23,0,
+2026-12-03,benestar,Estètica i benestar,20,14,1630
+2026-12-03,banca,Banca i finances,5,2,
