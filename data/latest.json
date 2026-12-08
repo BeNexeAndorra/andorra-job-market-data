@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T19:53:24+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T18:44:12+00:00",
   "source": "https://feinandorra.com/dades/",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "attribution": "FeinAndorra (feinandorra.com)",
-  "active_jobs": 1294,
-  "new_last_7_days": 163,
+  "active_jobs": 1293,
+  "new_last_7_days": 140,
   "sources": 17,
   "remote_jobs": 0,
   "salary_month_eur": {
-    "n": 627,
+    "n": 626,
     "p25": 1600,
     "median": 1710,
     "p75": 1980
@@ -18,16 +18,16 @@
     {
       "id": "comerc",
       "name": "Comerç",
-      "jobs": 340,
+      "jobs": 339,
       "median_salary_eur": 1680,
       "jobs_with_salary": 110
     },
     {
       "id": "hostaleria",
       "name": "Hostaleria i restauració",
-      "jobs": 310,
+      "jobs": 309,
       "median_salary_eur": 1610,
-      "jobs_with_salary": 203
+      "jobs_with_salary": 202
     },
     {
       "id": "construccio",
@@ -46,7 +46,7 @@
     {
       "id": "transport",
       "name": "Transport i logística",
-      "jobs": 63,
+      "jobs": 64,
       "median_salary_eur": 1900,
       "jobs_with_salary": 21
     },
@@ -118,9 +118,9 @@
     {
       "id": "encamp",
       "name": "Encamp",
-      "jobs": 122,
+      "jobs": 121,
       "median_salary_eur": 1650,
-      "jobs_with_salary": 81
+      "jobs_with_salary": 80
     },
     {
       "id": "la-massana",
@@ -152,7 +152,7 @@
     }
   ],
   "by_employment_type": {
-    "full_time": 1194,
+    "full_time": 1193,
     "part_time": 47,
     "temporary": 32,
     "seasonal": 17,
@@ -167,8 +167,8 @@
   },
   "by_source": {
     "Servei d'Ocupació (Govern)": 588,
-    "Enxampa": 334,
-    "BuscoFeina": 164,
+    "Enxampa": 335,
+    "BuscoFeina": 162,
     "treballandorra.com": 53,
     "Grup Pyrénées": 34,
     "Grandvalira Resorts": 29,
