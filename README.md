@@ -10,11 +10,11 @@ Open, daily-updated statistics on job offers in Andorra: how many jobs are activ
 | | |
 |---|---|
 | Date | 2026-12-12 |
-| Active job offers | 1 293 |
-| New in the last 7 days | 75 |
-| Median gross monthly salary (published) | 1 710 € (P25 1 610 € – P75 1 990 €; 624 offers with salary) |
-| Top sectors | Retail (333), Hospitality and catering (306), Construction and trades (235) |
-| Top parishes | Andorra la Vella (698), Escaldes-Engordany (153), Encamp (120) |
+| Active job offers | 1 285 |
+| New in the last 7 days | 76 |
+| Median gross monthly salary (published) | 1 710 € (P25 1 610 € – P75 1 980 €; 622 offers with salary) |
+| Top sectors | Retail (329), Hospitality and catering (304), Construction and trades (234) |
+| Top parishes | Andorra la Vella (693), Escaldes-Engordany (152), Encamp (120) |
 <!-- stats:end -->
 
 ## Files
