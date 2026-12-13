@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T22:26:31+00:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T21:53:57+00:00",
   "source": "https://feinandorra.com/dades/",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "attribution": "FeinAndorra (feinandorra.com)",
-  "active_jobs": 1285,
-  "new_last_7_days": 76,
+  "active_jobs": 1275,
+  "new_last_7_days": 72,
   "sources": 17,
   "remote_jobs": 0,
   "salary_month_eur": {
-    "n": 622,
+    "n": 620,
     "p25": 1610,
     "median": 1710,
     "p75": 1980
@@ -18,21 +18,21 @@
     {
       "id": "comerc",
       "name": "Comerç",
-      "jobs": 329,
+      "jobs": 327,
       "median_salary_eur": 1670,
       "jobs_with_salary": 106
     },
     {
       "id": "hostaleria",
       "name": "Hostaleria i restauració",
-      "jobs": 304,
+      "jobs": 300,
       "median_salary_eur": 1610,
-      "jobs_with_salary": 198
+      "jobs_with_salary": 196
     },
     {
       "id": "construccio",
       "name": "Construcció i oficis",
-      "jobs": 234,
+      "jobs": 233,
       "median_salary_eur": 1950,
       "jobs_with_salary": 182
     },
@@ -46,14 +46,14 @@
     {
       "id": "transport",
       "name": "Transport i logística",
-      "jobs": 67,
+      "jobs": 66,
       "median_salary_eur": 1900,
       "jobs_with_salary": 21
     },
     {
       "id": "salut",
       "name": "Salut i atenció",
-      "jobs": 60,
+      "jobs": 59,
       "median_salary_eur": 1790,
       "jobs_with_salary": 21
     },
@@ -74,7 +74,7 @@
     {
       "id": "tecnologia",
       "name": "Tecnologia i màrqueting",
-      "jobs": 29,
+      "jobs": 28,
       "median_salary_eur": 1800,
       "jobs_with_salary": 7
     },
@@ -104,30 +104,30 @@
     {
       "id": "andorra-la-vella",
       "name": "Andorra la Vella",
-      "jobs": 693,
+      "jobs": 690,
       "median_salary_eur": 1790,
       "jobs_with_salary": 301
     },
     {
       "id": "escaldes-engordany",
       "name": "Escaldes-Engordany",
-      "jobs": 152,
+      "jobs": 149,
       "median_salary_eur": 1700,
-      "jobs_with_salary": 86
+      "jobs_with_salary": 85
     },
     {
       "id": "encamp",
       "name": "Encamp",
-      "jobs": 120,
+      "jobs": 119,
       "median_salary_eur": 1650,
       "jobs_with_salary": 77
     },
     {
       "id": "la-massana",
       "name": "La Massana",
-      "jobs": 101,
+      "jobs": 99,
       "median_salary_eur": 1670,
-      "jobs_with_salary": 49
+      "jobs_with_salary": 48
     },
     {
       "id": "sant-julia-de-loria",
@@ -139,7 +139,7 @@
     {
       "id": "canillo",
       "name": "Canillo",
-      "jobs": 62,
+      "jobs": 61,
       "median_salary_eur": 1660,
       "jobs_with_salary": 50
     },
@@ -152,7 +152,7 @@
     }
   ],
   "by_employment_type": {
-    "full_time": 1188,
+    "full_time": 1178,
     "part_time": 45,
     "temporary": 32,
     "seasonal": 16,
@@ -166,9 +166,9 @@
   },
   "by_source": {
     "Servei d'Ocupació (Govern)": 588,
-    "Enxampa": 341,
-    "BuscoFeina": 156,
-    "treballandorra.com": 51,
+    "Enxampa": 340,
+    "BuscoFeina": 148,
+    "treballandorra.com": 50,
     "Grup Pyrénées": 34,
     "Grandvalira Resorts": 29,
     "BOPA": 23,

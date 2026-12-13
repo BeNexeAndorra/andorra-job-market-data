@@ -9,12 +9,12 @@ Estadístiques obertes i actualitzades cada dia sobre les ofertes de feina a And
 <!-- stats:start -->
 | | |
 |---|---|
-| Data | 2026-12-12 |
-| Ofertes de feina actives | 1 285 |
-| Noves els últims 7 dies | 76 |
-| Sou brut mensual medià (publicat) | 1 710 € (P25 1 610 € – P75 1 980 €; 622 ofertes amb sou) |
-| Sectors amb més ofertes | Comerç (329), Hostaleria i restauració (304), Construcció i oficis (234) |
-| Parròquies amb més ofertes | Andorra la Vella (693), Escaldes-Engordany (152), Encamp (120) |
+| Data | 2026-12-13 |
+| Ofertes de feina actives | 1 275 |
+| Noves els últims 7 dies | 72 |
+| Sou brut mensual medià (publicat) | 1 710 € (P25 1 610 € – P75 1 980 €; 620 ofertes amb sou) |
+| Sectors amb més ofertes | Comerç (327), Hostaleria i restauració (300), Construcció i oficis (233) |
+| Parròquies amb més ofertes | Andorra la Vella (690), Escaldes-Engordany (149), Encamp (119) |
 <!-- stats:end -->
 
 ## Fitxers
