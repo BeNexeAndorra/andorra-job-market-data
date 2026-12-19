@@ -9,12 +9,12 @@ Estadísticas abiertas y actualizadas cada día sobre las ofertas de empleo en A
 <!-- stats:start -->
 | | |
 |---|---|
-| Fecha | 2026-12-18 |
-| Ofertas de empleo activas | 1 286 |
-| Nuevas en los últimos 7 días | 110 |
-| Salario bruto mensual mediano (publicado) | 1 710 € (P25 1 610 € – P75 2 000 €; 594 ofertas con salario) |
-| Sectores con más ofertas | Comercio (354), Hostelería y restauración (286), Construcción y oficios (217) |
-| Parroquias con más ofertas | Andorra la Vella (620), Escaldes-Engordany (143), Encamp (111) |
+| Fecha | 2026-12-19 |
+| Ofertas de empleo activas | 1 284 |
+| Nuevas en los últimos 7 días | 116 |
+| Salario bruto mensual mediano (publicado) | 1 710 € (P25 1 610 € – P75 2 000 €; 598 ofertas con salario) |
+| Sectores con más ofertas | Comercio (354), Hostelería y restauración (287), Construcción y oficios (217) |
+| Parroquias con más ofertas | Andorra la Vella (624), Escaldes-Engordany (140), Encamp (111) |
 <!-- stats:end -->
 
 ## Archivos
