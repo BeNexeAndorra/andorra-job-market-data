@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T13:59:36+00:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T13:24:46+00:00",
   "source": "https://feinandorra.com/dades/",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "attribution": "FeinAndorra (feinandorra.com)",
-  "active_jobs": 1321,
-  "new_last_7_days": 82,
+  "active_jobs": 1319,
+  "new_last_7_days": 68,
   "sources": 16,
   "remote_jobs": 0,
   "salary_month_eur": {
-    "n": 584,
+    "n": 583,
     "p25": 1610,
     "median": 1710,
     "p75": 1980
@@ -18,14 +18,14 @@
     {
       "id": "comerc",
       "name": "Comerç",
-      "jobs": 386,
+      "jobs": 387,
       "median_salary_eur": 1690,
       "jobs_with_salary": 101
     },
     {
       "id": "hostaleria",
       "name": "Hostaleria i restauració",
-      "jobs": 288,
+      "jobs": 286,
       "median_salary_eur": 1610,
       "jobs_with_salary": 184
     },
@@ -60,9 +60,9 @@
     {
       "id": "neteja",
       "name": "Neteja i manteniment",
-      "jobs": 46,
+      "jobs": 45,
       "median_salary_eur": 1610,
-      "jobs_with_salary": 22
+      "jobs_with_salary": 21
     },
     {
       "id": "educacio",
@@ -104,14 +104,14 @@
     {
       "id": "andorra-la-vella",
       "name": "Andorra la Vella",
-      "jobs": 639,
+      "jobs": 637,
       "median_salary_eur": 1800,
-      "jobs_with_salary": 284
+      "jobs_with_salary": 283
     },
     {
       "id": "escaldes-engordany",
       "name": "Escaldes-Engordany",
-      "jobs": 149,
+      "jobs": 150,
       "median_salary_eur": 1700,
       "jobs_with_salary": 80
     },
@@ -132,7 +132,7 @@
     {
       "id": "canillo",
       "name": "Canillo",
-      "jobs": 67,
+      "jobs": 66,
       "median_salary_eur": 1650,
       "jobs_with_salary": 52
     },
@@ -152,9 +152,9 @@
     }
   ],
   "by_employment_type": {
-    "full_time": 1226,
+    "full_time": 1225,
     "part_time": 35,
-    "temporary": 31,
+    "temporary": 30,
     "seasonal": 18,
     "intern": 11
   },
@@ -166,8 +166,8 @@
   },
   "by_source": {
     "Servei d'Ocupació (Govern)": 551,
-    "Enxampa": 346,
-    "BuscoFeina": 213,
+    "Enxampa": 343,
+    "BuscoFeina": 214,
     "treballandorra.com": 48,
     "Grup Pyrénées": 30,
     "Avança": 26,
