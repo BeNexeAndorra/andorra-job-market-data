@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T13:24:46+00:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T13:34:58+00:00",
   "source": "https://feinandorra.com/dades/",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "attribution": "FeinAndorra (feinandorra.com)",
-  "active_jobs": 1319,
+  "active_jobs": 1318,
   "new_last_7_days": 68,
   "sources": 16,
   "remote_jobs": 0,
@@ -32,7 +32,7 @@
     {
       "id": "construccio",
       "name": "Construcció i oficis",
-      "jobs": 214,
+      "jobs": 213,
       "median_salary_eur": 1950,
       "jobs_with_salary": 164
     },
@@ -104,7 +104,7 @@
     {
       "id": "andorra-la-vella",
       "name": "Andorra la Vella",
-      "jobs": 637,
+      "jobs": 636,
       "median_salary_eur": 1800,
       "jobs_with_salary": 283
     },
@@ -152,7 +152,7 @@
     }
   ],
   "by_employment_type": {
-    "full_time": 1225,
+    "full_time": 1224,
     "part_time": 35,
     "temporary": 30,
     "seasonal": 18,
@@ -166,7 +166,7 @@
   },
   "by_source": {
     "Servei d'Ocupació (Govern)": 551,
-    "Enxampa": 343,
+    "Enxampa": 342,
     "BuscoFeina": 214,
     "treballandorra.com": 48,
     "Grup Pyrénées": 30,
