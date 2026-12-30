@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T15:12:07+00:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T14:30:25+00:00",
   "source": "https://feinandorra.com/dades/",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "attribution": "FeinAndorra (feinandorra.com)",
-  "active_jobs": 1297,
-  "new_last_7_days": 103,
+  "active_jobs": 1311,
+  "new_last_7_days": 101,
   "sources": 16,
   "remote_jobs": 0,
   "salary_month_eur": {
-    "n": 572,
+    "n": 570,
     "p25": 1610,
     "median": 1710,
-    "p75": 2000
+    "p75": 1980
   },
   "by_sector": [
     {
       "id": "comerc",
       "name": "Comerç",
-      "jobs": 382,
+      "jobs": 385,
       "median_salary_eur": 1690,
-      "jobs_with_salary": 101
+      "jobs_with_salary": 99
     },
     {
       "id": "hostaleria",
       "name": "Hostaleria i restauració",
-      "jobs": 282,
+      "jobs": 281,
       "median_salary_eur": 1610,
-      "jobs_with_salary": 178
+      "jobs_with_salary": 177
     },
     {
       "id": "construccio",
       "name": "Construcció i oficis",
-      "jobs": 212,
+      "jobs": 214,
       "median_salary_eur": 1950,
-      "jobs_with_salary": 163
+      "jobs_with_salary": 164
     },
     {
       "id": "oficina",
       "name": "Administració i oficina",
-      "jobs": 142,
+      "jobs": 147,
       "median_salary_eur": 2000,
-      "jobs_with_salary": 36
+      "jobs_with_salary": 35
     },
     {
       "id": "transport",
       "name": "Transport i logística",
-      "jobs": 67,
+      "jobs": 70,
       "median_salary_eur": 1950,
       "jobs_with_salary": 19
     },
     {
       "id": "salut",
       "name": "Salut i atenció",
-      "jobs": 61,
+      "jobs": 62,
       "median_salary_eur": 1800,
       "jobs_with_salary": 19
     },
@@ -67,7 +67,7 @@
     {
       "id": "educacio",
       "name": "Educació i lleure",
-      "jobs": 33,
+      "jobs": 34,
       "median_salary_eur": 1820,
       "jobs_with_salary": 13
     },
@@ -75,8 +75,8 @@
       "id": "tecnologia",
       "name": "Tecnologia i màrqueting",
       "jobs": 28,
-      "median_salary_eur": 1800,
-      "jobs_with_salary": 7
+      "median_salary_eur": 1820,
+      "jobs_with_salary": 8
     },
     {
       "id": "esqui-i-muntanya",
@@ -104,44 +104,44 @@
     {
       "id": "andorra-la-vella",
       "name": "Andorra la Vella",
-      "jobs": 613,
+      "jobs": 621,
       "median_salary_eur": 1800,
-      "jobs_with_salary": 277
+      "jobs_with_salary": 276
     },
     {
       "id": "escaldes-engordany",
       "name": "Escaldes-Engordany",
-      "jobs": 149,
+      "jobs": 151,
       "median_salary_eur": 1700,
       "jobs_with_salary": 81
     },
     {
       "id": "encamp",
       "name": "Encamp",
-      "jobs": 113,
-      "median_salary_eur": 1700,
-      "jobs_with_salary": 72
+      "jobs": 114,
+      "median_salary_eur": 1660,
+      "jobs_with_salary": 73
     },
     {
       "id": "la-massana",
       "name": "La Massana",
-      "jobs": 80,
+      "jobs": 81,
       "median_salary_eur": 1690,
       "jobs_with_salary": 38
     },
     {
       "id": "canillo",
       "name": "Canillo",
-      "jobs": 68,
+      "jobs": 71,
       "median_salary_eur": 1620,
-      "jobs_with_salary": 51
+      "jobs_with_salary": 50
     },
     {
       "id": "sant-julia-de-loria",
       "name": "Sant Julià de Lòria",
       "jobs": 62,
       "median_salary_eur": 1710,
-      "jobs_with_salary": 20
+      "jobs_with_salary": 19
     },
     {
       "id": "ordino",
@@ -152,26 +152,27 @@
     }
   ],
   "by_employment_type": {
-    "full_time": 1214,
+    "full_time": 1221,
+    "part_time": 33,
     "temporary": 29,
-    "part_time": 26,
     "seasonal": 18,
     "intern": 10
   },
   "by_language_required": {
-    "es": 416,
-    "ca": 200,
-    "en": 71,
-    "fr": 51
+    "es": 412,
+    "ca": 198,
+    "en": 70,
+    "fr": 51,
+    "pt": 1
   },
   "by_source": {
-    "Servei d'Ocupació (Govern)": 540,
-    "Enxampa": 329,
-    "BuscoFeina": 219,
-    "treballandorra.com": 47,
+    "Servei d'Ocupació (Govern)": 536,
+    "Enxampa": 337,
+    "BuscoFeina": 220,
+    "treballandorra.com": 49,
+    "BOPA": 32,
     "Grup Pyrénées": 32,
     "Avança": 26,
-    "BOPA": 25,
     "Grandvalira Resorts": 24,
     "CFP – Borsa de treball": 14,
     "eTalentum": 11,
