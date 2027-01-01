@@ -1,13 +1,13 @@
 date,id,name,jobs,jobs_with_salary,median_salary_eur
-2026-12-31,comerc,Comerç,387,99,1670
-2026-12-31,hostaleria,Hostaleria i restauració,278,174,1610
-2026-12-31,construccio,Construcció i oficis,216,166,1950
-2026-12-31,oficina,Administració i oficina,145,35,2000
-2026-12-31,transport,Transport i logística,72,21,1900
-2026-12-31,salut,Salut i atenció,62,19,1800
-2026-12-31,neteja,Neteja i manteniment,43,20,1610
-2026-12-31,educacio,Educació i lleure,34,13,1820
-2026-12-31,tecnologia,Tecnologia i màrqueting,28,8,1820
-2026-12-31,esqui-i-muntanya,Esquí i muntanya,20,4,1610
-2026-12-31,benestar,Estètica i benestar,17,12,1630
-2026-12-31,banca,Banca i finances,10,1,
+2027-01-01,comerc,Comerç,385,99,1670
+2027-01-01,hostaleria,Hostaleria i restauració,278,174,1610
+2027-01-01,construccio,Construcció i oficis,215,166,1950
+2027-01-01,oficina,Administració i oficina,144,35,2000
+2027-01-01,transport,Transport i logística,72,21,1900
+2027-01-01,salut,Salut i atenció,62,20,1800
+2027-01-01,neteja,Neteja i manteniment,43,20,1610
+2027-01-01,educacio,Educació i lleure,33,13,1820
+2027-01-01,tecnologia,Tecnologia i màrqueting,28,8,1820
+2027-01-01,esqui-i-muntanya,Esquí i muntanya,20,4,1610
+2027-01-01,benestar,Estètica i benestar,18,13,1630
+2027-01-01,banca,Banca i finances,10,1,
