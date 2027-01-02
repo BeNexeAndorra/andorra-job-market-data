@@ -9,11 +9,11 @@ Statistiques ouvertes et mises à jour chaque jour sur les offres d'emploi en An
 <!-- stats:start -->
 | | |
 |---|---|
-| Date | 2027-01-01 |
+| Date | 2027-01-02 |
 | Offres d'emploi actives | 1 308 |
-| Nouvelles ces 7 derniers jours | 100 |
+| Nouvelles ces 7 derniers jours | 99 |
 | Salaire brut mensuel médian (publié) | 1 710 € (P25 1 610 € – P75 1 980 €; 574 offres avec salaire) |
-| Secteurs avec le plus d'offres | Commerce (385), Hôtellerie et restauration (278), Construction et métiers (215) |
+| Secteurs avec le plus d'offres | Commerce (385), Hôtellerie et restauration (278), Construction et métiers (214) |
 | Paroisses avec le plus d'offres | Andorra la Vella (620), Escaldes-Engordany (150), Encamp (115) |
 <!-- stats:end -->
 
